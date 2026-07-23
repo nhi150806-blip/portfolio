@@ -1,4 +1,29 @@
-# React + Vite
+# My Portfolio
+
+## About Me
+
+I am an Economics student interested in Data Analysis, Economic Research, FDI, Sustainability, and Machine Learning.
+
+## Skills
+
+- Python
+- SQL
+- Stata
+- Power BI
+
+## Projects
+
+### FDI and CO2 Emissions Analysis
+
+Research about the impact of Foreign Direct Investment on CO2 emissions using panel data models.
+
+Tools:
+- Stata
+- Econometrics
+
+### Data Analysis Projects
+
+Using Python, SQL and Power BI to analyze real-world datasets.# React + Vite
 
 This template provides a minimal setup to get React working in Vite with HMR and some ESLint rules.
 
