@@ -1,0 +1,498 @@
+.navbar{
+
+position:fixed;
+
+top:0;
+
+left:0;
+
+right:0;
+
+display:flex;
+
+justify-content:space-between;
+
+align-items:center;
+
+padding:25px 80px;
+
+background:#111827;
+
+z-index:1000;
+
+}
+
+display:flex;
+
+justify-content:space-between;
+
+align-items:center;
+
+padding:25px 80px;
+
+background:#111827;
+
+}
+
+.navbar ul{
+
+display:flex;
+
+gap:40px;
+
+list-style:none;
+
+align-items:center;
+
+}
+
+.navbar li{
+
+cursor:pointer;
+
+}
+
+.hero{
+
+display:flex;
+
+justify-content:space-between;
+
+align-items:center;
+
+padding:150px 80px;
+
+min-height:100vh;
+
+}
+.hero-text{
+
+width:50%;
+
+}
+
+.hero-text h1{
+
+font-size:60px;
+
+margin-bottom:20px;
+
+}
+
+.hero-text p{
+
+font-size:22px;
+
+margin-bottom:30px;
+
+color:#d1d5db;
+
+}
+
+.buttons{
+
+display:flex;
+
+gap:20px;
+
+}
+
+.buttons button{
+
+padding:15px 30px;
+
+border:none;
+
+border-radius:8px;
+
+cursor:pointer;
+
+font-size:16px;
+
+}
+
+.hero-image img{
+
+width:350px;
+
+height:350px;
+
+border-radius:50%;
+
+object-fit:cover;
+
+border:6px solid #4f6ef7;
+
+}
+.about{
+
+padding:80px;
+
+}
+
+.about h2{
+
+font-size:40px;
+
+margin-bottom:20px;
+
+}
+
+.about p{
+
+font-size:18px;
+
+line-height:35px;
+
+margin-bottom:15px;
+
+color:#d1d5db;
+
+}
+
+.skills{
+    padding:100px 80px;
+}
+
+.skill{
+    margin-bottom:30px;
+}
+
+.skill p{
+    margin-bottom:10px;
+    font-size:20px;
+}
+
+progress{
+    width:100%;
+    height:20px;
+}
+.bar{
+
+height:12px;
+
+background:#374151;
+
+border-radius:10px;
+
+overflow:hidden;
+
+}
+
+.progress{
+
+height:100%;
+
+background:#3b82f6;
+
+border-radius:10px;
+
+}
+.navbar a{
+
+text-decoration:none;
+
+color:white;
+
+}
+
+.navbar a:hover{
+
+color:#3b82f6;
+
+}
+.buttons button{
+
+padding:15px 30px;
+
+border:none;
+
+border-radius:8px;
+
+font-size:16px;
+
+cursor:pointer;
+
+background:#2563eb;
+
+color:white;
+
+transition:0.3s;
+
+}
+
+.buttons button:hover{
+
+background:#1d4ed8;
+
+transform:translateY(-3px);
+
+}
+.social{
+
+display:flex;
+
+gap:25px;
+
+margin-top:30px;
+
+font-size:30px;
+
+}
+
+.social svg{
+
+cursor:pointer;
+
+transition:.3s;
+
+}
+
+.social svg:hover{
+
+color:#3b82f6;
+
+transform:scale(1.2);
+
+}
+.hero-image img{
+
+width:350px;
+
+height:350px;
+
+border-radius:50%;
+
+object-fit:cover;
+
+border:5px solid #3b82f6;
+
+}
+.hero-text h1{
+
+font-size:70px;
+
+margin:10px 0;
+
+}
+
+.hero-text h2{
+
+font-size:32px;
+
+color:#3b82f6;
+
+margin-bottom:20px;
+
+}
+
+.hero-text p{
+
+font-size:20px;
+
+line-height:35px;
+
+max-width:500px;
+
+}
+.navbar h2{
+    font-size:36px;
+    font-weight:700;
+}
+.education{
+    padding:100px 80px;
+}
+
+.education h2{
+    font-size:42px;
+    margin-bottom:40px;
+}
+
+.edu-card{
+    background:#1b2035;
+    padding:30px;
+    border-radius:15px;
+    transition:.3s;
+}
+
+.edu-card:hover{
+    transform:translateY(-8px);
+}
+
+.edu-card h3{
+    color:#4f6ef7;
+    margin-bottom:10px;
+}
+.projects{
+
+padding:100px 80px;
+
+}
+
+.projects h2{
+
+font-size:42px;
+
+margin-bottom:40px;
+
+}
+
+.project-container{
+
+display:flex;
+
+gap:40px;
+
+flex-wrap:wrap;
+
+}
+
+.project-card{
+
+background:#1b2035;
+
+border:1px solid #2d3d63;
+
+box-shadow:0 8px 20px rgba(0,0,0,.3);
+
+}
+.project-card:hover{
+
+transform:translateY(-12px);
+
+box-shadow:0 20px 40px rgba(79,110,247,.4);
+
+}
+.project-card img{
+
+width:100%;
+
+height:220px;
+
+object-fit:cover;
+
+}
+
+.project-card h3{
+
+padding:20px;
+
+font-size:26px;
+
+}
+
+.project-card p{
+
+padding:0 20px;
+
+line-height:1.7;
+
+}
+
+.buttons{
+
+display:flex;
+
+gap:20px;
+
+padding:20px;
+
+}
+
+.buttons a{
+
+background:#4f6ef7;
+
+padding:12px 25px;
+
+border-radius:8px;
+
+text-decoration:none;
+
+color:white;
+
+transition:.3s;
+
+}
+
+.buttons a:hover{
+
+background:white;
+
+color:#4f6ef7;
+
+}
+.contact{
+
+padding:100px 80px;
+
+text-align:center;
+
+}
+
+.contact h2{
+
+font-size:42px;
+
+margin-bottom:40px;
+
+}
+
+.contact p{
+
+margin:15px 0;
+
+font-size:20px;
+
+}
+footer{
+    padding:30px;
+    text-align:center;
+    background:#101827;
+    margin-top:80px;
+}
+@media(max-width:768px){
+
+.hero{
+
+flex-direction:column;
+
+text-align:center;
+
+}
+
+.hero-image{
+
+margin-top:40px;
+
+}
+
+.navbar{
+
+flex-direction:column;
+
+gap:20px;
+
+}
+
+.project-container{
+
+justify-content:center;
+
+}
+
+}
+body{
+
+font-family:'Poppins',sans-serif;
+
+background:#0f172a;
+
+color:white;
+
+}
+html{
+
+scroll-behavior:smooth;
+
+}
